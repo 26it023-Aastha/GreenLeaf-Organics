@@ -1,0 +1,268 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f8f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background-color: #245b45;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+header h1 span {
+    color: #c4e7a5;
+}
+
+header p {
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c4e7a5;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+        url("https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 550px;
+    padding: 150px 10%;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 55px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    max-width: 700px;
+    margin-bottom: 30px;
+}
+
+.hero a {
+    display: inline-block;
+    background-color: #c4e7a5;
+    color: #245b45;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.hero a:hover {
+    background-color: white;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 60px 10%;
+}
+
+section h2 {
+    color: #245b45;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* ABOUT SECTION */
+
+#about p {
+    font-size: 18px;
+    max-width: 900px;
+}
+
+/* PRODUCTS SECTION */
+
+#products {
+    background-color: #edf4e8;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+article {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+article h3 {
+    color: #245b45;
+    margin-bottom: 10px;
+}
+
+/* SERVICES SECTION */
+
+#services ul {
+    margin-left: 25px;
+    font-size: 18px;
+}
+
+#services li {
+    margin-bottom: 10px;
+}
+
+/* FEATURED SECTION */
+
+aside {
+    background-color: #dceecf;
+    padding: 30px;
+    margin: 30px 10%;
+    border-left: 6px solid #245b45;
+    border-radius: 8px;
+}
+
+aside h2 {
+    color: #245b45;
+}
+
+/* TABLE SECTION */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 14px;
+    text-align: left;
+}
+
+th {
+    background-color: #245b45;
+    color: white;
+}
+
+/* CONTACT SECTION */
+
+#contact {
+    background-color: #edf4e8;
+}
+
+form {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #245b45;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #397a5c;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #245b45;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero {
+        padding: 100px 8%;
+        min-height: 450px;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    section {
+        padding: 40px 8%;
+    }
+
+    aside {
+        margin: 20px 8%;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
